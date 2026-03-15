@@ -1,50 +1,13 @@
-# Welcome to your Expo app 👋
+# ✍️ Libreta de Mamá
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Una aplicación móvil bimonetaria ($/Bs) diseñada para facilitar el cálculo de precios de venta bajo la metodología de margen sobre precio de venta (contabilidad real).
 
-## Get started
+### ✨ Características:
+* **Fórmula Contable:** Cálculo de precios dividiendo el costo entre el factor de margen (0.9, 0.8, 0.7).
+* **Bimonetaria:** Soporte para Dólares ($) y Bolívares (Bs).
+* **Historial:** Guardado de ventas diarias con almacenamiento local.
+* **Compartir:** Formato elegante para enviar listas de precios por WhatsApp.
 
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 🛠️ Tecnologías:
+* React Native / Expo
+* AsyncStorage (Persistencia de datos)
